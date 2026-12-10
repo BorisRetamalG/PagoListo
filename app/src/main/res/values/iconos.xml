@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Ícono de la aplicación. Para cambiarlo, reemplaza el número por la opción elegida (1 a 6):
+        1 Boleta con check · 2 Escudo · 3 Calendario · 4 Carpeta · 5 Check circular · 6 Nube de respaldo
+    -->
+    <item name="icono_app" type="drawable">@drawable/ic_opcion_5</item>
+</resources>

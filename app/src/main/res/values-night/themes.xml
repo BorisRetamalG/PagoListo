@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_noche">#121413</color>
+    <style name="Theme.PagosAlDia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fondo_noche</item>
+    </style>
+</resources>
